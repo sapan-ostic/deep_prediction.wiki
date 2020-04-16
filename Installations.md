@@ -5,6 +5,7 @@ Download argoverse-api
 ```
 git clone https://github.com/argoai/argoverse-api.git
 pip install -e argoverse-api
+#use --user if installing on GCP
 ```
 
 For literals, install mypy 
