@@ -19,9 +19,9 @@ wget https://s3.amazonaws.com/argoai-argoverse/hd_maps.tar.gz
 tar -xvf hd_maps.tar.gz
 rm hd_maps.tar.gz
 ```
-Your directory will look like this:
+Your argoverse-api directory will look like this:
 ```
-argoverse-api
+argoverse
     └── data_loading
     └── evaluation
     └── map_representation
