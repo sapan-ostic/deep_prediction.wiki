@@ -18,7 +18,33 @@ git push origin master
 ``` 
 
 ### Jupyter Notebook
+Follow the instructions at [Blog](https://towardsdatascience.com/running-jupyter-notebook-in-google-cloud-platform-in-15-min-61e16da34d52) to change firewall permissions.
+
+Create Configure file
+`jupyter notebook --generate-config`
+
+Edit using your favorite editor,
+`vim ~/.jupyter/jupyter_notebook_config.py`
+
+Add following lines to the file:
+```
+c = get_config()
+c.NotebookApp.ip = '*'
+c.NotebookApp.open_browser = False
+c.NotebookApp.port = <Port Number>
+```
+
+Run Jupyter Notebook
 `jupyter notebook --no-browser --port=<port number>`
+
+To create jupyter notebook password:
+```
+$ jupyter notebook password
+Enter password:  ****
+Verify password: ****
+[NotebookPasswordApp] Wrote hashed password to /Users/you/.jupyter/jupyter_notebook_config.json
+```
+
 
 ### Tensorboard
 ```
