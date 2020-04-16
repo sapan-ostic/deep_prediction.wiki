@@ -46,7 +46,7 @@ pip install -r requirements.txt
 
 ### 2) Download Data
 Argoverse provides both the full dataset, computed features and the sample version of the dataset. Head to [their website](https://www.argoverse.org/data.html#download-link) to see the download option.
-Here, we use pre-trained features.
+Here, we use pre-trained features. Follow the instruction in the `deep_prediction/`
 ```
 mkdir features
 cd features/
